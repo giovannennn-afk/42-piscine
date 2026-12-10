@@ -10,19 +10,20 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_str_is_lowercase(char *str)
+int	ft_str_is_lowercase(char *str)
 {
-    unsigned int i = 0;
+	unsigned int	i;
 
-    while(str[i] != '\0')
-    {
-        if(!(str[i] >= 'a' && str[i] <= 'z'))
-        {
-            return (0);
-        }
-        i++;
-    }
-    return (1);
+	i = 0;
+	while (str[i] != '\0')
+	{
+		if (!(str[i] >= 'a' && str[i] <= 'z'))
+		{
+			return (0);
+		}
+		i++;
+	}
+	return (1);
 }
 /*#include <stdio.h>
 
@@ -33,5 +34,5 @@ int main(void)
     printf("Entrada - %s\n", str);
     printf("Confirmador - %d\n", ft_str_is_lowercase(str));
 
-    return (0);  
+    return (0);
 }*/
